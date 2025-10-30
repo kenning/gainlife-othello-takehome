@@ -1,11 +1,24 @@
 # Gain Life Othello take-home
 
+## Installation
+
+`npm i`
+
+## Run the app
+
+`npm start`
+
+## Run unit tests for othello rules engine
+
+`npm test`
+
 ## Features beyond spec
 1. Can choose between different LLM's, could expand to more
 2. LLM control over white can be turned on and off mid-game
 3. `npm test` runs various tests with very pleasant and visible test cases in console
 4. `parse_conversations.py` can be dropped into `~/.claude/projects/<project name>` and run 
 	to export conversations with claude that happened in this folder.
+5. Chats with claude code can be viewed in the `claude_conversations/` folder.
 
 ## Prompt engineering notes:
 
@@ -46,5 +59,6 @@ strings, prompt, and regex all need to have the same ordering: row, then column.
 4. Make the styling not horrible; use tailwind or just actually make some more css classes
 5. Organize the project better, separating llmService, othelloRulesEngine + test
 6. Set up prettier and a git hook (extremely overkill for this)
-7. Learn how to actually be good at othello, or talk to someone who is, so I could confirm that
+7. Look more closely at unit tests to verify they are solid
+8. Learn how to actually be good at othello, or talk to someone who is, so I could confirm that
 	certain models are actually good or bad players (relatively). 
