@@ -1,0 +1,13 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  text-align: center;
+}
+h1 { 
+  margin-bottom: 0;
+}
+.flex-even-spacing {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
